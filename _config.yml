@@ -1,0 +1,40 @@
+# Site settings
+title: AsylumDX
+description: >-
+  Security notes and responsible disclosures.
+url: "https://asylumdx.com"
+baseurl: ""
+
+# Build settings
+theme: minima
+markdown: kramdown
+permalink: /disclosures/:year/:month/:title/
+
+minima:
+  skin: dark
+  social_links:
+    github: YOUR_GITHUB_USERNAME
+
+# Pages shown in the top nav (created as standalone .md files)
+header_pages:
+  - disclosures.md
+  - notes.md
+  - about.md
+
+# Collections
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
